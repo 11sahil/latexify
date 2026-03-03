@@ -1,0 +1,15 @@
+django
+djangorestframework
+django-allauth
+psycopg2-binary
+celery
+redis
+django-celery-results
+django-cors-headers
+boto3
+django-storages
+python-docx
+anthropic
+python-decouple
+whitenoise
+gunicorn
